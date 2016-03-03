@@ -14,8 +14,8 @@
 **Presentation Decks**
 * [[Intro to OpenStreetMap]]
 * [[Intro to OSM Elemenents]]
-* [[iD Editor Quickie]]
-* [[JOSM Editor Quickie]]
-* [[OsmAnd Editor Quickie]]
-* [[Introduction to Tasking Manager]]
+* [[iD editor Quickie]]
+* [[JOSM editor Quickie]]
+* [[OsmAnd editor Quickie]]
+* [[Intro to Tasking Manager]]
 * [[Swag designs]]
