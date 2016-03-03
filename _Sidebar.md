@@ -1,8 +1,5 @@
 **OSMph Events**
-* [[About]]
-* [[To do]]
-* [[Doing]]
-* [[Done!]]
+* [Public Calendar](https://calendar.google.com/calendar/embed?src=f6bs3rcjs41dmqq8arqt90fh0k%40group.calendar.google.com&ctz=Asia/Manila)
 
 **Checklist for Events**
 * [[Pre-event]]
